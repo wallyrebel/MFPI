@@ -1,18 +1,18 @@
 {
   "snapshot": "pre-publication",
   "season": 2026,
-  "week": 12,
+  "week": 13,
   "status": "PUBLISHED",
   "formula_version": "MFPI-3.2",
-  "generated_at": "2026-11-17T17:12:09.484096+00:00",
-  "cutoff_at": "2026-11-17T11:00:00-06:00",
-  "audited_at": "2026-11-17T17:14:44.278552+00:00",
+  "generated_at": "2026-11-24T17:11:55.216849+00:00",
+  "cutoff_at": "2026-11-24T11:00:00-06:00",
+  "audited_at": "2026-11-24T17:13:50.363704+00:00",
   "outcome": "PASS_WITH_WARNINGS",
   "teams": 225,
-  "unique_games": 1242,
+  "unique_games": 1270,
   "blocking": 0,
   "warnings": 2,
-  "info": 85,
+  "info": 84,
   "issue_counts": [
     {
       "severity": "INFO",
@@ -23,11 +23,6 @@
       "severity": "INFO",
       "code": "PENDING_RESULTS",
       "count": 30
-    },
-    {
-      "severity": "INFO",
-      "code": "RATING_TIE",
-      "count": 1
     },
     {
       "severity": "INFO",
@@ -69,15 +64,15 @@
     {
       "code": "UNUSUAL_SCORE",
       "severity": "INFO",
-      "message": "Hernando High School game on 2026-09-11 finished 60-58; flagged for a source check only.",
-      "team_id": "hernando",
+      "message": "Heidelberg High School game on 2026-09-18 finished 60-0; flagged for a source check only.",
+      "team_id": "heidelberg",
       "context": {}
     },
     {
       "code": "UNUSUAL_SCORE",
       "severity": "INFO",
-      "message": "Heidelberg High School game on 2026-09-18 finished 60-0; flagged for a source check only.",
-      "team_id": "heidelberg",
+      "message": "Hernando High School game on 2026-09-11 finished 60-58; flagged for a source check only.",
+      "team_id": "hernando",
       "context": {}
     },
     {
@@ -99,6 +94,13 @@
       "severity": "INFO",
       "message": "Wayne County High School game on 2026-11-13 finished 69-56; flagged for a source check only.",
       "team_id": "wayne-county",
+      "context": {}
+    },
+    {
+      "code": "UNUSUAL_SCORE",
+      "severity": "INFO",
+      "message": "Magee High School game on 2026-08-28 finished 64-0; flagged for a source check only.",
+      "team_id": "magee",
       "context": {}
     },
     {
@@ -126,13 +128,6 @@
       "context": {
         "date": "2026-10-23"
       }
-    },
-    {
-      "code": "UNUSUAL_SCORE",
-      "severity": "INFO",
-      "message": "Magee High School game on 2026-08-28 finished 64-0; flagged for a source check only.",
-      "team_id": "magee",
-      "context": {}
     },
     {
       "code": "UNUSUAL_SCORE",
@@ -193,15 +188,15 @@
     {
       "code": "UNUSUAL_SCORE",
       "severity": "INFO",
-      "message": "Velma Jackson High School game on 2026-09-25 finished 74-46; flagged for a source check only.",
-      "team_id": "velma-jackson",
+      "message": "North Pontotoc High School game on 2026-10-16 finished 70-6; flagged for a source check only.",
+      "team_id": "north-pontotoc",
       "context": {}
     },
     {
       "code": "UNUSUAL_SCORE",
       "severity": "INFO",
-      "message": "North Pontotoc High School game on 2026-10-16 finished 70-6; flagged for a source check only.",
-      "team_id": "north-pontotoc",
+      "message": "Velma Jackson High School game on 2026-09-25 finished 74-46; flagged for a source check only.",
+      "team_id": "velma-jackson",
       "context": {}
     },
     {
@@ -459,15 +454,15 @@
     {
       "code": "PENDING_RESULTS",
       "severity": "INFO",
-      "message": "Franklin High School has 1 listing(s) awaiting a verified result.",
-      "team_id": "franklin",
+      "message": "Simmons High School has 1 listing(s) awaiting a verified result.",
+      "team_id": "simmons",
       "context": {}
     },
     {
       "code": "PENDING_RESULTS",
       "severity": "INFO",
-      "message": "Simmons High School has 1 listing(s) awaiting a verified result.",
-      "team_id": "simmons",
+      "message": "Franklin High School has 1 listing(s) awaiting a verified result.",
+      "team_id": "franklin",
       "context": {}
     },
     {
@@ -611,17 +606,17 @@
       "context": {}
     },
     {
-      "code": "SCHEDULE_GAP",
-      "severity": "INFO",
-      "message": "Crystal Springs High School has 9 verified games against a statewide median of 11.",
-      "team_id": "crystal-springs",
-      "context": {}
-    },
-    {
       "code": "PENDING_RESULTS",
       "severity": "INFO",
       "message": "Salem Attendance Center has 1 listing(s) awaiting a verified result.",
       "team_id": "salem",
+      "context": {}
+    },
+    {
+      "code": "SCHEDULE_GAP",
+      "severity": "INFO",
+      "message": "Crystal Springs High School has 9 verified games against a statewide median of 11.",
+      "team_id": "crystal-springs",
       "context": {}
     },
     {
@@ -657,13 +652,6 @@
       "severity": "INFO",
       "message": "Ashland Middle-High School has 1 listing(s) awaiting a verified result.",
       "team_id": "ashland",
-      "context": {}
-    },
-    {
-      "code": "RATING_TIE",
-      "severity": "INFO",
-      "message": "Starkville High School and Diberville Senior High Sch share a full-precision rating; tie-breakers decided the order.",
-      "team_id": "diberville",
       "context": {}
     }
   ]

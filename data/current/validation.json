@@ -1,9 +1,9 @@
 {
   "valid": false,
-  "expected_games": 1265,
-  "verified_games": 1242,
+  "expected_games": 1293,
+  "verified_games": 1270,
   "missing_games": 23,
-  "coverage_percentage": 98.18,
+  "coverage_percentage": 98.22,
   "issues": [
     {
       "code": "REVIEWED_IDENTITY_APPLIED",
@@ -159,6 +159,14 @@
             "home_source_id": "490851",
             "away": "Franklin County",
             "away_source_id": "260769"
+          },
+          {
+            "game_id": "8126192",
+            "date": "2026-11-20T17:00:00-08:00",
+            "home": "Franklin County",
+            "home_source_id": "260769",
+            "away": "Seminary",
+            "away_source_id": "260872"
           }
         ]
       }
@@ -279,6 +287,14 @@
             "date": "2026-11-13T17:00:00-08:00",
             "home": "DeSoto Central",
             "home_source_id": "241879",
+            "away": "Germantown",
+            "away_source_id": "260771"
+          },
+          {
+            "game_id": "8125888",
+            "date": "2026-11-20T17:00:00-08:00",
+            "home": "Oxford",
+            "home_source_id": "243929",
             "away": "Germantown",
             "away_source_id": "260771"
           }
@@ -2289,6 +2305,28 @@
       }
     },
     {
+      "code": "QUARANTINED_DUPLICATE_MATCHUP",
+      "severity": "WARNING",
+      "message": "Counted one of 2 identical listings for ('2026-11-20', 'kemper-county', 'northside').",
+      "context": {
+        "game_ids": [
+          "8127670",
+          "8166574"
+        ]
+      }
+    },
+    {
+      "code": "QUARANTINED_DUPLICATE_MATCHUP",
+      "severity": "WARNING",
+      "message": "Counted one of 2 identical listings for ('2026-11-20', 'cleveland-central', 'west-point').",
+      "context": {
+        "game_ids": [
+          "8137704",
+          "8166554"
+        ]
+      }
+    },
+    {
       "code": "TEAM_DOUBLE_BOOKED",
       "severity": "WARNING",
       "message": "wesson is credited with 2 completed games on 2026-10-23; one may belong to a same-named school.",
@@ -2348,11 +2386,6 @@
             "severity": "INFO",
             "code": "PENDING_RESULTS",
             "count": 30
-          },
-          {
-            "severity": "INFO",
-            "code": "RATING_TIE",
-            "count": 1
           },
           {
             "severity": "INFO",
