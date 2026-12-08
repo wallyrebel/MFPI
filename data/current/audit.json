@@ -1,15 +1,15 @@
 {
   "snapshot": "pre-publication",
   "season": 2026,
-  "week": 14,
+  "week": 15,
   "status": "PUBLISHED",
   "formula_version": "MFPI-3.2",
-  "generated_at": "2026-12-01T17:14:49.535339+00:00",
-  "cutoff_at": "2026-12-01T11:00:00-06:00",
-  "audited_at": "2026-12-01T17:17:09.303605+00:00",
+  "generated_at": "2026-12-08T17:11:18.066691+00:00",
+  "cutoff_at": "2026-12-08T11:00:00-06:00",
+  "audited_at": "2026-12-08T17:13:08.553674+00:00",
   "outcome": "PASS_WITH_WARNINGS",
   "teams": 225,
-  "unique_games": 1284,
+  "unique_games": 1291,
   "blocking": 0,
   "warnings": 2,
   "info": 84,
@@ -104,13 +104,6 @@
       "context": {}
     },
     {
-      "code": "UNUSUAL_SCORE",
-      "severity": "INFO",
-      "message": "Magee High School game on 2026-08-28 finished 64-0; flagged for a source check only.",
-      "team_id": "magee",
-      "context": {}
-    },
-    {
       "code": "OPPONENT_LISTING_UNDER_REVIEW",
       "severity": "WARNING",
       "message": "wilkinson-county's 2026-10-23 game against Wesson Attendance Center involves a double-booked listing.",
@@ -128,6 +121,13 @@
       "context": {
         "date": "2026-10-23"
       }
+    },
+    {
+      "code": "UNUSUAL_SCORE",
+      "severity": "INFO",
+      "message": "Magee High School game on 2026-08-28 finished 64-0; flagged for a source check only.",
+      "team_id": "magee",
+      "context": {}
     },
     {
       "code": "UNUSUAL_SCORE",
@@ -447,15 +447,15 @@
     {
       "code": "PENDING_RESULTS",
       "severity": "INFO",
-      "message": "Mize Attendance Center has 1 listing(s) awaiting a verified result.",
-      "team_id": "mize",
+      "message": "Simmons High School has 1 listing(s) awaiting a verified result.",
+      "team_id": "simmons",
       "context": {}
     },
     {
       "code": "PENDING_RESULTS",
       "severity": "INFO",
-      "message": "Simmons High School has 1 listing(s) awaiting a verified result.",
-      "team_id": "simmons",
+      "message": "Mize Attendance Center has 1 listing(s) awaiting a verified result.",
+      "team_id": "mize",
       "context": {}
     },
     {
@@ -529,17 +529,17 @@
       "context": {}
     },
     {
-      "code": "PENDING_RESULTS",
-      "severity": "INFO",
-      "message": "French Camp has 1 listing(s) awaiting a verified result.",
-      "team_id": "french-camp",
-      "context": {}
-    },
-    {
       "code": "SCHEDULE_GAP",
       "severity": "INFO",
       "message": "Nettleton High School has 9 verified games against a statewide median of 11.",
       "team_id": "nettleton",
+      "context": {}
+    },
+    {
+      "code": "PENDING_RESULTS",
+      "severity": "INFO",
+      "message": "French Camp has 1 listing(s) awaiting a verified result.",
+      "team_id": "french-camp",
       "context": {}
     },
     {
