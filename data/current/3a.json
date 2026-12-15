@@ -1,17 +1,17 @@
 {
   "metadata": {
     "season": 2026,
-    "week": 15,
-    "generated_at": "2026-12-08T17:11:18.066691+00:00",
-    "cutoff_at": "2026-12-08T11:00:00-06:00",
+    "week": 16,
+    "generated_at": "2026-12-15T17:11:53.513261+00:00",
+    "cutoff_at": "2026-12-15T11:00:00-06:00",
     "formula_version": "MFPI-3.2",
     "status": "PROVISIONAL",
-    "run_id": "2026-week-15-20261208T171118066691Z",
+    "run_id": "2026-week-16-20261215T171153513261Z",
     "data_sources": [
       {
         "name": "MHSAA official score center",
         "url": "https://scores.misshsaa.com/",
-        "retrieved_at": "2026-12-08T17:11:22.204268+00:00"
+        "retrieved_at": "2026-12-15T17:11:57.869993+00:00"
       },
       {
         "name": "MHSAA 2025-27 football classifications",
@@ -20,14 +20,14 @@
       {
         "name": "Media Rank and Strength of Schedule",
         "url": "https://www.maxpreps.com/ms/football/rankings/1/",
-        "retrieved_at": "2026-12-08T17:11:18.068610+00:00",
-        "source_updated_at": "12/6/2026",
+        "retrieved_at": "2026-12-15T17:11:53.514516+00:00",
+        "source_updated_at": "12/13/2026",
         "cached_fallback": false
       },
       {
         "name": "Secondary score verification",
         "url": "https://www.maxpreps.com/ms/football/scores/",
-        "retrieved_at": "2026-12-08T17:11:29.506451+00:00",
+        "retrieved_at": "2026-12-15T17:12:04.043537+00:00",
         "team_schedule_pages_checked": 225,
         "secondary_results_used": 20,
         "secondary_statuses_used": 0,
@@ -115,12 +115,12 @@
       "class_rank": 1,
       "mfpi": 85.1,
       "mfpi_unrounded": 85.13839286,
-      "previous_state_rank": 23,
-      "state_rank_change": 1,
+      "previous_state_rank": 22,
+      "state_rank_change": 0,
       "previous_class_rank": 1,
       "class_rank_change": 0,
-      "previous_mfpi": 84.0,
-      "mfpi_change": 1.1,
+      "previous_mfpi": 85.1,
+      "mfpi_change": 0.0,
       "pf_per_game": 35.9,
       "pa_per_game": 20.9,
       "pending_games": 0,
@@ -131,7 +131,7 @@
       "class_schedule_delta": 0.071,
       "schedule_direction": "Mostly same class",
       "maxpreps_state_rank": 26,
-      "maxpreps_rating": 69.17,
+      "maxpreps_rating": 69.14,
       "maxpreps_strength": 38.3,
       "components": {
         "performance": {
@@ -368,7 +368,7 @@
         }
       ],
       "bye_adjustment": null,
-      "explanation": "State ranking: up 1 spot to No. 22 (from No. 23). MFPI rating: increased 1.1 points to 85.1. Opponent-adjusted performance percentile 88.4; schedule-strength percentile 80.8."
+      "explanation": "State ranking: unchanged at No. 22. MFPI rating: unchanged at 85.1. Opponent-adjusted performance percentile 88.4; schedule-strength percentile 80.8."
     },
     {
       "team_id": "winona",
@@ -381,13 +381,13 @@
       "state_rank": 29,
       "class_rank": 2,
       "mfpi": 80.7,
-      "mfpi_unrounded": 80.72321429,
-      "previous_state_rank": 34,
-      "state_rank_change": 5,
-      "previous_class_rank": 3,
-      "class_rank_change": 1,
-      "previous_mfpi": 78.8,
-      "mfpi_change": 1.9,
+      "mfpi_unrounded": 80.74553571,
+      "previous_state_rank": 29,
+      "state_rank_change": 0,
+      "previous_class_rank": 2,
+      "class_rank_change": 0,
+      "previous_mfpi": 80.7,
+      "mfpi_change": 0.0,
       "pf_per_game": 46.9,
       "pa_per_game": 12.6,
       "pending_games": 0,
@@ -397,8 +397,8 @@
       "down_games": 2,
       "class_schedule_delta": 0.143,
       "schedule_direction": "Mostly same class",
-      "maxpreps_state_rank": 24,
-      "maxpreps_rating": 70.99,
+      "maxpreps_state_rank": 23,
+      "maxpreps_rating": 71.33,
       "maxpreps_strength": 28.5,
       "components": {
         "performance": {
@@ -414,16 +414,16 @@
           "contribution": 9.732143
         },
         "maxpreps_rank": {
-          "raw": -24.0,
-          "normalized": 91.964286,
+          "raw": -23.0,
+          "normalized": 92.410714,
           "weight": 0.1,
-          "contribution": 9.196429
+          "contribution": 9.241071
         },
         "maxpreps_sos": {
           "raw": 28.5,
-          "normalized": 51.339286,
+          "normalized": 51.116071,
           "weight": 0.1,
-          "contribution": 5.133929
+          "contribution": 5.111607
         },
         "record": {
           "raw": 1.0,
@@ -648,7 +648,7 @@
         }
       ],
       "bye_adjustment": null,
-      "explanation": "State ranking: up 5 spots to No. 29 (from No. 34). MFPI rating: increased 1.9 points to 80.7. Opponent-adjusted performance percentile 92.4; schedule-strength percentile 48.7."
+      "explanation": "State ranking: unchanged at No. 29. MFPI rating: unchanged at 80.7. Opponent-adjusted performance percentile 92.4; schedule-strength percentile 48.7."
     },
     {
       "team_id": "seminary",
@@ -660,14 +660,14 @@
       "games_played": 15,
       "state_rank": 31,
       "class_rank": 3,
-      "mfpi": 79.9,
-      "mfpi_unrounded": 79.89285714,
-      "previous_state_rank": 29,
-      "state_rank_change": -2,
-      "previous_class_rank": 2,
-      "class_rank_change": -1,
-      "previous_mfpi": 80.1,
-      "mfpi_change": -0.2,
+      "mfpi": 80.0,
+      "mfpi_unrounded": 79.98214286,
+      "previous_state_rank": 31,
+      "state_rank_change": 0,
+      "previous_class_rank": 3,
+      "class_rank_change": 0,
+      "previous_mfpi": 79.9,
+      "mfpi_change": 0.1,
       "pf_per_game": 37.3,
       "pa_per_game": 13.5,
       "pending_games": 0,
@@ -677,8 +677,8 @@
       "down_games": 1,
       "class_schedule_delta": 0.533,
       "schedule_direction": "Playing up",
-      "maxpreps_state_rank": 43,
-      "maxpreps_rating": 61.33,
+      "maxpreps_state_rank": 41,
+      "maxpreps_rating": 62.15,
       "maxpreps_strength": 30.6,
       "components": {
         "performance": {
@@ -694,10 +694,10 @@
           "contribution": 11.607143
         },
         "maxpreps_rank": {
-          "raw": -43.0,
-          "normalized": 84.375,
+          "raw": -41.0,
+          "normalized": 85.267857,
           "weight": 0.1,
-          "contribution": 8.4375
+          "contribution": 8.526786
         },
         "maxpreps_sos": {
           "raw": 30.6,
@@ -928,7 +928,7 @@
         }
       ],
       "bye_adjustment": null,
-      "explanation": "State ranking: down 2 spots to No. 31 (from No. 29). MFPI rating: decreased 0.2 points to 79.9. Opponent-adjusted performance percentile 88.8; schedule-strength percentile 58.0."
+      "explanation": "State ranking: unchanged at No. 31. MFPI rating: increased 0.1 points to 80.0. Opponent-adjusted performance percentile 88.8; schedule-strength percentile 58.0."
     },
     {
       "team_id": "choctaw-county",
@@ -938,16 +938,16 @@
       "region": "4",
       "record": "5-7",
       "games_played": 12,
-      "state_rank": 42,
+      "state_rank": 41,
       "class_rank": 4,
       "mfpi": 77.0,
-      "mfpi_unrounded": 76.97767857,
-      "previous_state_rank": 41,
-      "state_rank_change": -1,
+      "mfpi_unrounded": 77.02232143,
+      "previous_state_rank": 42,
+      "state_rank_change": 1,
       "previous_class_rank": 4,
       "class_rank_change": 0,
-      "previous_mfpi": 76.2,
-      "mfpi_change": 0.8,
+      "previous_mfpi": 77.0,
+      "mfpi_change": 0.0,
       "pf_per_game": 29.9,
       "pa_per_game": 23.6,
       "pending_games": 0,
@@ -957,8 +957,8 @@
       "down_games": 2,
       "class_schedule_delta": 0.167,
       "schedule_direction": "Mostly same class",
-      "maxpreps_state_rank": 45,
-      "maxpreps_rating": 60.62,
+      "maxpreps_state_rank": 44,
+      "maxpreps_rating": 60.72,
       "maxpreps_strength": 37.9,
       "components": {
         "performance": {
@@ -974,10 +974,10 @@
           "contribution": 15.982143
         },
         "maxpreps_rank": {
-          "raw": -45.0,
-          "normalized": 83.482143,
+          "raw": -44.0,
+          "normalized": 83.928571,
           "weight": 0.1,
-          "contribution": 8.348214
+          "contribution": 8.392857
         },
         "maxpreps_sos": {
           "raw": 37.9,
@@ -1169,7 +1169,7 @@
         }
       ],
       "bye_adjustment": null,
-      "explanation": "State ranking: down 1 spot to No. 42 (from No. 41). MFPI rating: increased 0.8 points to 77.0. Opponent-adjusted performance percentile 78.6; schedule-strength percentile 79.9."
+      "explanation": "State ranking: up 1 spot to No. 41 (from No. 42). MFPI rating: unchanged at 77.0. Opponent-adjusted performance percentile 78.6; schedule-strength percentile 79.9."
     },
     {
       "team_id": "magee",
@@ -1182,13 +1182,13 @@
       "state_rank": 61,
       "class_rank": 5,
       "mfpi": 69.2,
-      "mfpi_unrounded": 69.21428571,
-      "previous_state_rank": 56,
-      "state_rank_change": -5,
+      "mfpi_unrounded": 69.23660714,
+      "previous_state_rank": 61,
+      "state_rank_change": 0,
       "previous_class_rank": 5,
       "class_rank_change": 0,
-      "previous_mfpi": 69.8,
-      "mfpi_change": -0.6,
+      "previous_mfpi": 69.2,
+      "mfpi_change": 0.0,
       "pf_per_game": 33.9,
       "pa_per_game": 19.7,
       "pending_games": 0,
@@ -1198,8 +1198,8 @@
       "down_games": 3,
       "class_schedule_delta": -0.231,
       "schedule_direction": "Mostly same class",
-      "maxpreps_state_rank": 66,
-      "maxpreps_rating": 54.1,
+      "maxpreps_state_rank": 65,
+      "maxpreps_rating": 54.55,
       "maxpreps_strength": 28.4,
       "components": {
         "performance": {
@@ -1215,16 +1215,16 @@
           "contribution": 10.089286
         },
         "maxpreps_rank": {
-          "raw": -66.0,
-          "normalized": 75.0,
+          "raw": -65.0,
+          "normalized": 75.446429,
           "weight": 0.1,
-          "contribution": 7.5
+          "contribution": 7.544643
         },
         "maxpreps_sos": {
           "raw": 28.4,
-          "normalized": 50.669643,
+          "normalized": 50.446429,
           "weight": 0.1,
-          "contribution": 5.066964
+          "contribution": 5.044643
         },
         "record": {
           "raw": 0.769231,
@@ -1423,7 +1423,7 @@
         }
       ],
       "bye_adjustment": null,
-      "explanation": "State ranking: down 5 spots to No. 61 (from No. 56). MFPI rating: decreased 0.6 points to 69.2. Opponent-adjusted performance percentile 75.4; schedule-strength percentile 50.4."
+      "explanation": "State ranking: unchanged at No. 61. MFPI rating: unchanged at 69.2. Opponent-adjusted performance percentile 75.4; schedule-strength percentile 50.4."
     },
     {
       "team_id": "raleigh",
@@ -1435,14 +1435,14 @@
       "games_played": 10,
       "state_rank": 70,
       "class_rank": 6,
-      "mfpi": 66.4,
-      "mfpi_unrounded": 66.43080357,
-      "previous_state_rank": 67,
-      "state_rank_change": -3,
+      "mfpi": 66.3,
+      "mfpi_unrounded": 66.34151786,
+      "previous_state_rank": 70,
+      "state_rank_change": 0,
       "previous_class_rank": 6,
       "class_rank_change": 0,
-      "previous_mfpi": 67.4,
-      "mfpi_change": -1.0,
+      "previous_mfpi": 66.4,
+      "mfpi_change": -0.1,
       "pf_per_game": 28.5,
       "pa_per_game": 17.0,
       "pending_games": 0,
@@ -1452,8 +1452,8 @@
       "down_games": 2,
       "class_schedule_delta": 0.3,
       "schedule_direction": "Playing up",
-      "maxpreps_state_rank": 83,
-      "maxpreps_rating": 48.94,
+      "maxpreps_state_rank": 85,
+      "maxpreps_rating": 49.01,
       "maxpreps_strength": 29.7,
       "components": {
         "performance": {
@@ -1469,10 +1469,10 @@
           "contribution": 10.982143
         },
         "maxpreps_rank": {
-          "raw": -83.0,
-          "normalized": 68.75,
+          "raw": -85.0,
+          "normalized": 67.857143,
           "weight": 0.1,
-          "contribution": 6.875
+          "contribution": 6.785714
         },
         "maxpreps_sos": {
           "raw": 29.7,
@@ -1638,7 +1638,7 @@
         }
       ],
       "bye_adjustment": null,
-      "explanation": "State ranking: down 3 spots to No. 70 (from No. 67). MFPI rating: decreased 1.0 points to 66.4. Opponent-adjusted performance percentile 71.9; schedule-strength percentile 54.9."
+      "explanation": "State ranking: unchanged at No. 70. MFPI rating: decreased 0.1 points to 66.3. Opponent-adjusted performance percentile 71.9; schedule-strength percentile 54.9."
     },
     {
       "team_id": "presbyterian-christian",
@@ -1651,13 +1651,13 @@
       "state_rank": 80,
       "class_rank": 7,
       "mfpi": 61.2,
-      "mfpi_unrounded": 61.22321429,
-      "previous_state_rank": 79,
-      "state_rank_change": -1,
+      "mfpi_unrounded": 61.17857143,
+      "previous_state_rank": 80,
+      "state_rank_change": 0,
       "previous_class_rank": 7,
       "class_rank_change": 0,
-      "previous_mfpi": 61.7,
-      "mfpi_change": -0.5,
+      "previous_mfpi": 61.2,
+      "mfpi_change": 0.0,
       "pf_per_game": 28.7,
       "pa_per_game": 21.2,
       "pending_games": 0,
@@ -1667,9 +1667,9 @@
       "down_games": 1,
       "class_schedule_delta": 0.167,
       "schedule_direction": "Mostly same class",
-      "maxpreps_state_rank": 82,
-      "maxpreps_rating": 48.95,
-      "maxpreps_strength": 28.4,
+      "maxpreps_state_rank": 84,
+      "maxpreps_rating": 49.02,
+      "maxpreps_strength": 28.5,
       "components": {
         "performance": {
           "raw": 7.366119,
@@ -1684,16 +1684,16 @@
           "contribution": 9.553571
         },
         "maxpreps_rank": {
-          "raw": -82.0,
-          "normalized": 69.196429,
+          "raw": -84.0,
+          "normalized": 68.303571,
           "weight": 0.1,
-          "contribution": 6.919643
+          "contribution": 6.830357
         },
         "maxpreps_sos": {
-          "raw": 28.4,
-          "normalized": 50.669643,
+          "raw": 28.5,
+          "normalized": 51.116071,
           "weight": 0.1,
-          "contribution": 5.066964
+          "contribution": 5.111607
         },
         "record": {
           "raw": 0.692308,
@@ -1892,7 +1892,7 @@
         }
       ],
       "bye_adjustment": null,
-      "explanation": "State ranking: down 1 spot to No. 80 (from No. 79). MFPI rating: decreased 0.5 points to 61.2. Opponent-adjusted performance percentile 65.2; schedule-strength percentile 47.8."
+      "explanation": "State ranking: unchanged at No. 80. MFPI rating: unchanged at 61.2. Opponent-adjusted performance percentile 65.2; schedule-strength percentile 47.8."
     },
     {
       "team_id": "edwards",
@@ -1902,16 +1902,16 @@
       "region": "3",
       "record": "10-1",
       "games_played": 11,
-      "state_rank": 88,
+      "state_rank": 89,
       "class_rank": 8,
       "mfpi": 57.9,
-      "mfpi_unrounded": 57.94642857,
-      "previous_state_rank": 89,
-      "state_rank_change": 1,
+      "mfpi_unrounded": 57.90178571,
+      "previous_state_rank": 88,
+      "state_rank_change": -1,
       "previous_class_rank": 8,
       "class_rank_change": 0,
-      "previous_mfpi": 57.7,
-      "mfpi_change": 0.2,
+      "previous_mfpi": 57.9,
+      "mfpi_change": 0.0,
       "pf_per_game": 32.5,
       "pa_per_game": 7.6,
       "pending_games": 0,
@@ -1921,8 +1921,8 @@
       "down_games": 2,
       "class_schedule_delta": 0.182,
       "schedule_direction": "Mostly same class",
-      "maxpreps_state_rank": 93,
-      "maxpreps_rating": 48.33,
+      "maxpreps_state_rank": 94,
+      "maxpreps_rating": 48.18,
       "maxpreps_strength": 18.1,
       "components": {
         "performance": {
@@ -1938,10 +1938,10 @@
           "contribution": 4.553571
         },
         "maxpreps_rank": {
-          "raw": -93.0,
-          "normalized": 64.285714,
+          "raw": -94.0,
+          "normalized": 63.839286,
           "weight": 0.1,
-          "contribution": 6.428571
+          "contribution": 6.383929
         },
         "maxpreps_sos": {
           "raw": 18.1,
@@ -2120,7 +2120,7 @@
         }
       ],
       "bye_adjustment": null,
-      "explanation": "State ranking: up 1 spot to No. 88 (from No. 89). MFPI rating: increased 0.2 points to 57.9. Opponent-adjusted performance percentile 69.2; schedule-strength percentile 22.8."
+      "explanation": "State ranking: down 1 spot to No. 89 (from No. 88). MFPI rating: unchanged at 57.9. Opponent-adjusted performance percentile 69.2; schedule-strength percentile 22.8."
     },
     {
       "team_id": "booneville",
@@ -2130,16 +2130,16 @@
       "region": "1",
       "record": "11-1",
       "games_played": 12,
-      "state_rank": 96,
+      "state_rank": 97,
       "class_rank": 9,
       "mfpi": 56.3,
-      "mfpi_unrounded": 56.34375,
-      "previous_state_rank": 97,
-      "state_rank_change": 1,
+      "mfpi_unrounded": 56.25446429,
+      "previous_state_rank": 96,
+      "state_rank_change": -1,
       "previous_class_rank": 9,
       "class_rank_change": 0,
-      "previous_mfpi": 55.8,
-      "mfpi_change": 0.5,
+      "previous_mfpi": 56.3,
+      "mfpi_change": 0.0,
       "pf_per_game": 33.9,
       "pa_per_game": 14.2,
       "pending_games": 0,
@@ -2149,8 +2149,8 @@
       "down_games": 2,
       "class_schedule_delta": 0.0,
       "schedule_direction": "Mostly same class",
-      "maxpreps_state_rank": 81,
-      "maxpreps_rating": 49.23,
+      "maxpreps_state_rank": 83,
+      "maxpreps_rating": 49.22,
       "maxpreps_strength": 19.6,
       "components": {
         "performance": {
@@ -2166,10 +2166,10 @@
           "contribution": 4.732143
         },
         "maxpreps_rank": {
-          "raw": -81.0,
-          "normalized": 69.642857,
+          "raw": -83.0,
+          "normalized": 68.75,
           "weight": 0.1,
-          "contribution": 6.964286
+          "contribution": 6.875
         },
         "maxpreps_sos": {
           "raw": 19.6,
@@ -2361,7 +2361,261 @@
         }
       ],
       "bye_adjustment": null,
-      "explanation": "State ranking: up 1 spot to No. 96 (from No. 97). MFPI rating: increased 0.5 points to 56.3. Opponent-adjusted performance percentile 63.4; schedule-strength percentile 23.7."
+      "explanation": "State ranking: down 1 spot to No. 97 (from No. 96). MFPI rating: unchanged at 56.3. Opponent-adjusted performance percentile 63.4; schedule-strength percentile 23.7."
+    },
+    {
+      "team_id": "aberdeen",
+      "slug": "aberdeen",
+      "team": "Aberdeen High School",
+      "classification": "3A",
+      "region": "4",
+      "record": "6-7",
+      "games_played": 13,
+      "state_rank": 104,
+      "class_rank": 10,
+      "mfpi": 54.1,
+      "mfpi_unrounded": 54.14732143,
+      "previous_state_rank": 105,
+      "state_rank_change": 1,
+      "previous_class_rank": 11,
+      "class_rank_change": 1,
+      "previous_mfpi": 54.1,
+      "mfpi_change": 0.0,
+      "pf_per_game": 27.2,
+      "pa_per_game": 32.6,
+      "pending_games": 0,
+      "data_status": "complete",
+      "up_games": 3,
+      "same_class_games": 7,
+      "down_games": 3,
+      "class_schedule_delta": -0.231,
+      "schedule_direction": "Mostly same class",
+      "maxpreps_state_rank": 127,
+      "maxpreps_rating": 41.34,
+      "maxpreps_strength": 33.0,
+      "components": {
+        "performance": {
+          "raw": 0.694886,
+          "normalized": 50.892857,
+          "weight": 0.35,
+          "contribution": 17.8125
+        },
+        "sos": {
+          "raw": 4.908547,
+          "normalized": 61.607143,
+          "weight": 0.2,
+          "contribution": 12.321429
+        },
+        "maxpreps_rank": {
+          "raw": -127.0,
+          "normalized": 53.125,
+          "weight": 0.1,
+          "contribution": 5.3125
+        },
+        "maxpreps_sos": {
+          "raw": 33.0,
+          "normalized": 71.875,
+          "weight": 0.1,
+          "contribution": 7.1875
+        },
+        "record": {
+          "raw": 0.461538,
+          "normalized": 49.553571,
+          "weight": 0.05,
+          "contribution": 2.477679
+        },
+        "offense": {
+          "raw": 27.076923,
+          "normalized": 56.25,
+          "weight": 0.08,
+          "contribution": 4.5
+        },
+        "defense": {
+          "raw": 18.461538,
+          "normalized": 25.0,
+          "weight": 0.08,
+          "contribution": 2.0
+        },
+        "recent": {
+          "raw": 6.575595,
+          "normalized": 63.392857,
+          "weight": 0.04,
+          "contribution": 2.535714
+        }
+      },
+      "game_results": [
+        {
+          "date": "2026-08-28T18:00:00-05:00",
+          "home": "okolona",
+          "away": "aberdeen",
+          "home_score": 32,
+          "away_score": 50,
+          "neutral": false,
+          "overtime": false,
+          "forfeit": false,
+          "calendar_date": "2026-08-28",
+          "game_id": "7614664",
+          "source": "mhsaa_score_center"
+        },
+        {
+          "date": "2026-09-04T18:00:00-05:00",
+          "home": "calhoun-city",
+          "away": "aberdeen",
+          "home_score": 36,
+          "away_score": 46,
+          "neutral": false,
+          "overtime": false,
+          "forfeit": false,
+          "calendar_date": "2026-09-04",
+          "game_id": "7614715",
+          "source": "mhsaa_score_center"
+        },
+        {
+          "date": "2026-09-11T19:00:00-05:00",
+          "home": "aberdeen",
+          "away": "west-lowndes",
+          "home_score": 48,
+          "away_score": 0,
+          "neutral": false,
+          "overtime": false,
+          "forfeit": false,
+          "calendar_date": "2026-09-11",
+          "game_id": "7614762",
+          "source": "mhsaa_score_center"
+        },
+        {
+          "date": "2026-09-18T19:00:00-05:00",
+          "home": "amory",
+          "away": "aberdeen",
+          "home_score": 31,
+          "away_score": 14,
+          "neutral": false,
+          "overtime": false,
+          "forfeit": false,
+          "calendar_date": "2026-09-18",
+          "game_id": "7614838",
+          "source": "mhsaa_score_center"
+        },
+        {
+          "date": "2026-09-25T19:00:00-05:00",
+          "home": "aberdeen",
+          "away": "itawamba-agricultural",
+          "home_score": 28,
+          "away_score": 69,
+          "neutral": false,
+          "overtime": false,
+          "forfeit": false,
+          "calendar_date": "2026-09-25",
+          "game_id": "7614858",
+          "source": "mhsaa_score_center"
+        },
+        {
+          "date": "2026-10-02T19:00:00-05:00",
+          "home": "aberdeen",
+          "away": "winona",
+          "home_score": 12,
+          "away_score": 56,
+          "neutral": false,
+          "overtime": false,
+          "forfeit": false,
+          "calendar_date": "2026-10-02",
+          "game_id": "7614930",
+          "source": "mhsaa_score_center"
+        },
+        {
+          "date": "2026-10-09T19:00:00-05:00",
+          "home": "choctaw-county",
+          "away": "aberdeen",
+          "home_score": 41,
+          "away_score": 6,
+          "neutral": false,
+          "overtime": false,
+          "forfeit": false,
+          "calendar_date": "2026-10-09",
+          "game_id": "7985122",
+          "source": "mhsaa_score_center"
+        },
+        {
+          "date": "2026-10-16T19:00:00-05:00",
+          "home": "aberdeen",
+          "away": "nettleton",
+          "home_score": 50,
+          "away_score": 16,
+          "neutral": false,
+          "overtime": false,
+          "forfeit": false,
+          "calendar_date": "2026-10-16",
+          "game_id": "7615040",
+          "source": "mhsaa_score_center"
+        },
+        {
+          "date": "2026-10-23T19:00:00-05:00",
+          "home": "aberdeen",
+          "away": "senatobia",
+          "home_score": 0,
+          "away_score": 13,
+          "neutral": false,
+          "overtime": false,
+          "forfeit": false,
+          "calendar_date": "2026-10-23",
+          "game_id": "7615098",
+          "source": "mhsaa_score_center"
+        },
+        {
+          "date": "2026-10-30T19:00:00-05:00",
+          "home": "noxubee-county",
+          "away": "aberdeen",
+          "home_score": 48,
+          "away_score": 20,
+          "neutral": false,
+          "overtime": false,
+          "forfeit": false,
+          "calendar_date": "2026-10-30",
+          "game_id": "7732341",
+          "source": "mhsaa_score_center"
+        },
+        {
+          "date": "2026-11-06T19:00:00-06:00",
+          "home": "north-panola",
+          "away": "aberdeen",
+          "home_score": 28,
+          "away_score": 36,
+          "neutral": false,
+          "overtime": false,
+          "forfeit": false,
+          "calendar_date": "2026-11-06",
+          "game_id": "8073612",
+          "source": "mhsaa_score_center"
+        },
+        {
+          "date": "2026-11-13T19:00:00-06:00",
+          "home": "aberdeen",
+          "away": "obannon",
+          "home_score": 32,
+          "away_score": 12,
+          "neutral": false,
+          "overtime": false,
+          "forfeit": false,
+          "calendar_date": "2026-11-13",
+          "game_id": "8092407",
+          "source": "mhsaa_score_center"
+        },
+        {
+          "date": "2026-11-20T19:00:00-06:00",
+          "home": "winona",
+          "away": "aberdeen",
+          "home_score": 42,
+          "away_score": 12,
+          "neutral": false,
+          "overtime": false,
+          "forfeit": false,
+          "calendar_date": "2026-11-20",
+          "game_id": "8125904",
+          "source": "mhsaa_score_center"
+        }
+      ],
+      "bye_adjustment": null,
+      "explanation": "State ranking: up 1 spot to No. 104 (from No. 105). MFPI rating: unchanged at 54.1. Opponent-adjusted performance percentile 50.9; schedule-strength percentile 61.6."
     },
     {
       "team_id": "franklin",
@@ -2371,16 +2625,16 @@
       "region": "7",
       "record": "7-6",
       "games_played": 13,
-      "state_rank": 104,
-      "class_rank": 10,
+      "state_rank": 105,
+      "class_rank": 11,
       "mfpi": 54.1,
       "mfpi_unrounded": 54.08705357,
-      "previous_state_rank": 103,
+      "previous_state_rank": 104,
       "state_rank_change": -1,
       "previous_class_rank": 10,
-      "class_rank_change": 0,
-      "previous_mfpi": 54.6,
-      "mfpi_change": -0.5,
+      "class_rank_change": -1,
+      "previous_mfpi": 54.1,
+      "mfpi_change": 0.0,
       "pf_per_game": 31.8,
       "pa_per_game": 27.7,
       "pending_games": 1,
@@ -2391,7 +2645,7 @@
       "class_schedule_delta": 0.077,
       "schedule_direction": "Mostly same class",
       "maxpreps_state_rank": 121,
-      "maxpreps_rating": 42.18,
+      "maxpreps_rating": 42.38,
       "maxpreps_strength": 28.3,
       "components": {
         "performance": {
@@ -2615,261 +2869,7 @@
         }
       ],
       "bye_adjustment": null,
-      "explanation": "State ranking: down 1 spot to No. 104 (from No. 103). MFPI rating: decreased 0.5 points to 54.1. Opponent-adjusted performance percentile 55.8; schedule-strength percentile 50.9. 1 listing due by the cutoff still lack a verified result."
-    },
-    {
-      "team_id": "aberdeen",
-      "slug": "aberdeen",
-      "team": "Aberdeen High School",
-      "classification": "3A",
-      "region": "4",
-      "record": "6-7",
-      "games_played": 13,
-      "state_rank": 105,
-      "class_rank": 11,
-      "mfpi": 54.1,
-      "mfpi_unrounded": 54.05803571,
-      "previous_state_rank": 107,
-      "state_rank_change": 2,
-      "previous_class_rank": 11,
-      "class_rank_change": 0,
-      "previous_mfpi": 52.7,
-      "mfpi_change": 1.4,
-      "pf_per_game": 27.2,
-      "pa_per_game": 32.6,
-      "pending_games": 0,
-      "data_status": "complete",
-      "up_games": 3,
-      "same_class_games": 7,
-      "down_games": 3,
-      "class_schedule_delta": -0.231,
-      "schedule_direction": "Mostly same class",
-      "maxpreps_state_rank": 129,
-      "maxpreps_rating": 41.2,
-      "maxpreps_strength": 33.0,
-      "components": {
-        "performance": {
-          "raw": 0.694886,
-          "normalized": 50.892857,
-          "weight": 0.35,
-          "contribution": 17.8125
-        },
-        "sos": {
-          "raw": 4.908547,
-          "normalized": 61.607143,
-          "weight": 0.2,
-          "contribution": 12.321429
-        },
-        "maxpreps_rank": {
-          "raw": -129.0,
-          "normalized": 52.232143,
-          "weight": 0.1,
-          "contribution": 5.223214
-        },
-        "maxpreps_sos": {
-          "raw": 33.0,
-          "normalized": 71.875,
-          "weight": 0.1,
-          "contribution": 7.1875
-        },
-        "record": {
-          "raw": 0.461538,
-          "normalized": 49.553571,
-          "weight": 0.05,
-          "contribution": 2.477679
-        },
-        "offense": {
-          "raw": 27.076923,
-          "normalized": 56.25,
-          "weight": 0.08,
-          "contribution": 4.5
-        },
-        "defense": {
-          "raw": 18.461538,
-          "normalized": 25.0,
-          "weight": 0.08,
-          "contribution": 2.0
-        },
-        "recent": {
-          "raw": 6.575595,
-          "normalized": 63.392857,
-          "weight": 0.04,
-          "contribution": 2.535714
-        }
-      },
-      "game_results": [
-        {
-          "date": "2026-08-28T18:00:00-05:00",
-          "home": "okolona",
-          "away": "aberdeen",
-          "home_score": 32,
-          "away_score": 50,
-          "neutral": false,
-          "overtime": false,
-          "forfeit": false,
-          "calendar_date": "2026-08-28",
-          "game_id": "7614664",
-          "source": "mhsaa_score_center"
-        },
-        {
-          "date": "2026-09-04T18:00:00-05:00",
-          "home": "calhoun-city",
-          "away": "aberdeen",
-          "home_score": 36,
-          "away_score": 46,
-          "neutral": false,
-          "overtime": false,
-          "forfeit": false,
-          "calendar_date": "2026-09-04",
-          "game_id": "7614715",
-          "source": "mhsaa_score_center"
-        },
-        {
-          "date": "2026-09-11T19:00:00-05:00",
-          "home": "aberdeen",
-          "away": "west-lowndes",
-          "home_score": 48,
-          "away_score": 0,
-          "neutral": false,
-          "overtime": false,
-          "forfeit": false,
-          "calendar_date": "2026-09-11",
-          "game_id": "7614762",
-          "source": "mhsaa_score_center"
-        },
-        {
-          "date": "2026-09-18T19:00:00-05:00",
-          "home": "amory",
-          "away": "aberdeen",
-          "home_score": 31,
-          "away_score": 14,
-          "neutral": false,
-          "overtime": false,
-          "forfeit": false,
-          "calendar_date": "2026-09-18",
-          "game_id": "7614838",
-          "source": "mhsaa_score_center"
-        },
-        {
-          "date": "2026-09-25T19:00:00-05:00",
-          "home": "aberdeen",
-          "away": "itawamba-agricultural",
-          "home_score": 28,
-          "away_score": 69,
-          "neutral": false,
-          "overtime": false,
-          "forfeit": false,
-          "calendar_date": "2026-09-25",
-          "game_id": "7614858",
-          "source": "mhsaa_score_center"
-        },
-        {
-          "date": "2026-10-02T19:00:00-05:00",
-          "home": "aberdeen",
-          "away": "winona",
-          "home_score": 12,
-          "away_score": 56,
-          "neutral": false,
-          "overtime": false,
-          "forfeit": false,
-          "calendar_date": "2026-10-02",
-          "game_id": "7614930",
-          "source": "mhsaa_score_center"
-        },
-        {
-          "date": "2026-10-09T19:00:00-05:00",
-          "home": "choctaw-county",
-          "away": "aberdeen",
-          "home_score": 41,
-          "away_score": 6,
-          "neutral": false,
-          "overtime": false,
-          "forfeit": false,
-          "calendar_date": "2026-10-09",
-          "game_id": "7985122",
-          "source": "mhsaa_score_center"
-        },
-        {
-          "date": "2026-10-16T19:00:00-05:00",
-          "home": "aberdeen",
-          "away": "nettleton",
-          "home_score": 50,
-          "away_score": 16,
-          "neutral": false,
-          "overtime": false,
-          "forfeit": false,
-          "calendar_date": "2026-10-16",
-          "game_id": "7615040",
-          "source": "mhsaa_score_center"
-        },
-        {
-          "date": "2026-10-23T19:00:00-05:00",
-          "home": "aberdeen",
-          "away": "senatobia",
-          "home_score": 0,
-          "away_score": 13,
-          "neutral": false,
-          "overtime": false,
-          "forfeit": false,
-          "calendar_date": "2026-10-23",
-          "game_id": "7615098",
-          "source": "mhsaa_score_center"
-        },
-        {
-          "date": "2026-10-30T19:00:00-05:00",
-          "home": "noxubee-county",
-          "away": "aberdeen",
-          "home_score": 48,
-          "away_score": 20,
-          "neutral": false,
-          "overtime": false,
-          "forfeit": false,
-          "calendar_date": "2026-10-30",
-          "game_id": "7732341",
-          "source": "mhsaa_score_center"
-        },
-        {
-          "date": "2026-11-06T19:00:00-06:00",
-          "home": "north-panola",
-          "away": "aberdeen",
-          "home_score": 28,
-          "away_score": 36,
-          "neutral": false,
-          "overtime": false,
-          "forfeit": false,
-          "calendar_date": "2026-11-06",
-          "game_id": "8073612",
-          "source": "mhsaa_score_center"
-        },
-        {
-          "date": "2026-11-13T19:00:00-06:00",
-          "home": "aberdeen",
-          "away": "obannon",
-          "home_score": 32,
-          "away_score": 12,
-          "neutral": false,
-          "overtime": false,
-          "forfeit": false,
-          "calendar_date": "2026-11-13",
-          "game_id": "8092407",
-          "source": "mhsaa_score_center"
-        },
-        {
-          "date": "2026-11-20T19:00:00-06:00",
-          "home": "winona",
-          "away": "aberdeen",
-          "home_score": 42,
-          "away_score": 12,
-          "neutral": false,
-          "overtime": false,
-          "forfeit": false,
-          "calendar_date": "2026-11-20",
-          "game_id": "8125904",
-          "source": "mhsaa_score_center"
-        }
-      ],
-      "bye_adjustment": null,
-      "explanation": "State ranking: up 2 spots to No. 105 (from No. 107). MFPI rating: increased 1.4 points to 54.1. Opponent-adjusted performance percentile 50.9; schedule-strength percentile 61.6."
+      "explanation": "State ranking: down 1 spot to No. 105 (from No. 104). MFPI rating: unchanged at 54.1. Opponent-adjusted performance percentile 55.8; schedule-strength percentile 50.9. 1 listing due by the cutoff still lack a verified result."
     },
     {
       "team_id": "hazlehurst",
@@ -2881,14 +2881,14 @@
       "games_played": 10,
       "state_rank": 112,
       "class_rank": 12,
-      "mfpi": 51.5,
-      "mfpi_unrounded": 51.47991071,
-      "previous_state_rank": 109,
-      "state_rank_change": -3,
+      "mfpi": 51.4,
+      "mfpi_unrounded": 51.43526786,
+      "previous_state_rank": 112,
+      "state_rank_change": 0,
       "previous_class_rank": 12,
       "class_rank_change": 0,
-      "previous_mfpi": 51.7,
-      "mfpi_change": -0.2,
+      "previous_mfpi": 51.5,
+      "mfpi_change": -0.1,
       "pf_per_game": 31.6,
       "pa_per_game": 26.0,
       "pending_games": 0,
@@ -2898,8 +2898,8 @@
       "down_games": 1,
       "class_schedule_delta": 0.3,
       "schedule_direction": "Playing up",
-      "maxpreps_state_rank": 109,
-      "maxpreps_rating": 44.18,
+      "maxpreps_state_rank": 110,
+      "maxpreps_rating": 44.15,
       "maxpreps_strength": 24.7,
       "components": {
         "performance": {
@@ -2915,10 +2915,10 @@
           "contribution": 8.928571
         },
         "maxpreps_rank": {
-          "raw": -109.0,
-          "normalized": 59.821429,
+          "raw": -110.0,
+          "normalized": 59.375,
           "weight": 0.1,
-          "contribution": 5.982143
+          "contribution": 5.9375
         },
         "maxpreps_sos": {
           "raw": 24.7,
@@ -3084,7 +3084,7 @@
         }
       ],
       "bye_adjustment": null,
-      "explanation": "State ranking: down 3 spots to No. 112 (from No. 109). MFPI rating: decreased 0.2 points to 51.5. Opponent-adjusted performance percentile 51.8; schedule-strength percentile 44.6."
+      "explanation": "State ranking: unchanged at No. 112. MFPI rating: decreased 0.1 points to 51.4. Opponent-adjusted performance percentile 51.8; schedule-strength percentile 44.6."
     },
     {
       "team_id": "kossuth",
@@ -3097,13 +3097,13 @@
       "state_rank": 122,
       "class_rank": 13,
       "mfpi": 46.9,
-      "mfpi_unrounded": 46.91071429,
-      "previous_state_rank": 126,
-      "state_rank_change": 4,
-      "previous_class_rank": 14,
-      "class_rank_change": 1,
-      "previous_mfpi": 45.7,
-      "mfpi_change": 1.2,
+      "mfpi_unrounded": 46.86607143,
+      "previous_state_rank": 122,
+      "state_rank_change": 0,
+      "previous_class_rank": 13,
+      "class_rank_change": 0,
+      "previous_mfpi": 46.9,
+      "mfpi_change": 0.0,
       "pf_per_game": 24.9,
       "pa_per_game": 21.7,
       "pending_games": 0,
@@ -3113,7 +3113,7 @@
       "down_games": 1,
       "class_schedule_delta": 0.1,
       "schedule_direction": "Mostly same class",
-      "maxpreps_state_rank": 138,
+      "maxpreps_state_rank": 139,
       "maxpreps_rating": 38.78,
       "maxpreps_strength": 23.8,
       "components": {
@@ -3130,10 +3130,10 @@
           "contribution": 6.964286
         },
         "maxpreps_rank": {
-          "raw": -138.0,
-          "normalized": 48.660714,
+          "raw": -139.0,
+          "normalized": 48.214286,
           "weight": 0.1,
-          "contribution": 4.866071
+          "contribution": 4.821429
         },
         "maxpreps_sos": {
           "raw": 23.8,
@@ -3312,7 +3312,7 @@
         }
       ],
       "bye_adjustment": null,
-      "explanation": "State ranking: up 4 spots to No. 122 (from No. 126). MFPI rating: increased 1.2 points to 46.9. Opponent-adjusted performance percentile 46.0; schedule-strength percentile 34.8."
+      "explanation": "State ranking: unchanged at No. 122. MFPI rating: unchanged at 46.9. Opponent-adjusted performance percentile 46.0; schedule-strength percentile 34.8."
     },
     {
       "team_id": "jefferson-davis-county",
@@ -3326,12 +3326,12 @@
       "class_rank": 14,
       "mfpi": 45.8,
       "mfpi_unrounded": 45.78794643,
-      "previous_state_rank": 123,
-      "state_rank_change": -2,
-      "previous_class_rank": 13,
-      "class_rank_change": -1,
-      "previous_mfpi": 46.5,
-      "mfpi_change": -0.7,
+      "previous_state_rank": 125,
+      "state_rank_change": 0,
+      "previous_class_rank": 14,
+      "class_rank_change": 0,
+      "previous_mfpi": 45.8,
+      "mfpi_change": 0.0,
       "pf_per_game": 22.2,
       "pa_per_game": 32.0,
       "pending_games": 0,
@@ -3341,8 +3341,8 @@
       "down_games": 1,
       "class_schedule_delta": 0.3,
       "schedule_direction": "Playing up",
-      "maxpreps_state_rank": 155,
-      "maxpreps_rating": 33.83,
+      "maxpreps_state_rank": 154,
+      "maxpreps_rating": 33.89,
       "maxpreps_strength": 32.7,
       "components": {
         "performance": {
@@ -3358,7 +3358,7 @@
           "contribution": 11.875
         },
         "maxpreps_rank": {
-          "raw": -155.0,
+          "raw": -154.0,
           "normalized": 42.857143,
           "weight": 0.1,
           "contribution": 4.285714
@@ -3540,7 +3540,7 @@
         }
       ],
       "bye_adjustment": null,
-      "explanation": "State ranking: down 2 spots to No. 125 (from No. 123). MFPI rating: decreased 0.7 points to 45.8. Opponent-adjusted performance percentile 41.1; schedule-strength percentile 59.4."
+      "explanation": "State ranking: unchanged at No. 125. MFPI rating: unchanged at 45.8. Opponent-adjusted performance percentile 41.1; schedule-strength percentile 59.4."
     },
     {
       "team_id": "st-stanislaus",
@@ -3558,8 +3558,8 @@
       "state_rank_change": 0,
       "previous_class_rank": 15,
       "class_rank_change": 0,
-      "previous_mfpi": 43.9,
-      "mfpi_change": -0.5,
+      "previous_mfpi": 43.4,
+      "mfpi_change": 0.0,
       "pf_per_game": 25.4,
       "pa_per_game": 25.5,
       "pending_games": 0,
@@ -3570,7 +3570,7 @@
       "class_schedule_delta": 0.6,
       "schedule_direction": "Playing up",
       "maxpreps_state_rank": 161,
-      "maxpreps_rating": 33.19,
+      "maxpreps_rating": 33.14,
       "maxpreps_strength": 25.5,
       "components": {
         "performance": {
@@ -3768,7 +3768,7 @@
         }
       ],
       "bye_adjustment": null,
-      "explanation": "State ranking: unchanged at No. 129. MFPI rating: decreased 0.5 points to 43.4. Opponent-adjusted performance percentile 42.9; schedule-strength percentile 40.6."
+      "explanation": "State ranking: unchanged at No. 129. MFPI rating: unchanged at 43.4. Opponent-adjusted performance percentile 42.9; schedule-strength percentile 40.6."
     },
     {
       "team_id": "north-panola",
@@ -3782,12 +3782,12 @@
       "class_rank": 16,
       "mfpi": 41.8,
       "mfpi_unrounded": 41.81473214,
-      "previous_state_rank": 135,
-      "state_rank_change": 1,
-      "previous_class_rank": 17,
-      "class_rank_change": 1,
-      "previous_mfpi": 41.2,
-      "mfpi_change": 0.6,
+      "previous_state_rank": 134,
+      "state_rank_change": 0,
+      "previous_class_rank": 16,
+      "class_rank_change": 0,
+      "previous_mfpi": 41.8,
+      "mfpi_change": 0.0,
       "pf_per_game": 27.8,
       "pa_per_game": 21.8,
       "pending_games": 0,
@@ -3798,7 +3798,7 @@
       "class_schedule_delta": -0.333,
       "schedule_direction": "Playing down",
       "maxpreps_state_rank": 152,
-      "maxpreps_rating": 34.65,
+      "maxpreps_rating": 34.64,
       "maxpreps_strength": 19.6,
       "components": {
         "performance": {
@@ -3983,7 +3983,7 @@
         }
       ],
       "bye_adjustment": null,
-      "explanation": "State ranking: up 1 spot to No. 134 (from No. 135). MFPI rating: increased 0.6 points to 41.8. Opponent-adjusted performance percentile 42.0; schedule-strength percentile 29.0."
+      "explanation": "State ranking: unchanged at No. 134. MFPI rating: unchanged at 41.8. Opponent-adjusted performance percentile 42.0; schedule-strength percentile 29.0."
     },
     {
       "team_id": "port-gibson",
@@ -3997,12 +3997,12 @@
       "class_rank": 17,
       "mfpi": 41.4,
       "mfpi_unrounded": 41.421875,
-      "previous_state_rank": 133,
-      "state_rank_change": -2,
-      "previous_class_rank": 16,
-      "class_rank_change": -1,
-      "previous_mfpi": 41.8,
-      "mfpi_change": -0.4,
+      "previous_state_rank": 135,
+      "state_rank_change": 0,
+      "previous_class_rank": 17,
+      "class_rank_change": 0,
+      "previous_mfpi": 41.4,
+      "mfpi_change": 0.0,
       "pf_per_game": 25.6,
       "pa_per_game": 23.4,
       "pending_games": 0,
@@ -4013,7 +4013,7 @@
       "class_schedule_delta": 0.3,
       "schedule_direction": "Playing up",
       "maxpreps_state_rank": 171,
-      "maxpreps_rating": 31.93,
+      "maxpreps_rating": 31.96,
       "maxpreps_strength": 21.7,
       "components": {
         "performance": {
@@ -4198,7 +4198,7 @@
         }
       ],
       "bye_adjustment": null,
-      "explanation": "State ranking: down 2 spots to No. 135 (from No. 133). MFPI rating: decreased 0.4 points to 41.4. Opponent-adjusted performance percentile 41.5; schedule-strength percentile 32.6."
+      "explanation": "State ranking: unchanged at No. 135. MFPI rating: unchanged at 41.4. Opponent-adjusted performance percentile 41.5; schedule-strength percentile 32.6."
     },
     {
       "team_id": "quitman",
@@ -4212,12 +4212,12 @@
       "class_rank": 18,
       "mfpi": 40.5,
       "mfpi_unrounded": 40.54017857,
-      "previous_state_rank": 136,
-      "state_rank_change": -1,
+      "previous_state_rank": 137,
+      "state_rank_change": 0,
       "previous_class_rank": 18,
       "class_rank_change": 0,
-      "previous_mfpi": 40.8,
-      "mfpi_change": -0.3,
+      "previous_mfpi": 40.5,
+      "mfpi_change": 0.0,
       "pf_per_game": 23.3,
       "pa_per_game": 27.9,
       "pending_games": 0,
@@ -4228,7 +4228,7 @@
       "class_schedule_delta": -0.083,
       "schedule_direction": "Mostly same class",
       "maxpreps_state_rank": 170,
-      "maxpreps_rating": 31.94,
+      "maxpreps_rating": 31.97,
       "maxpreps_strength": 25.8,
       "components": {
         "performance": {
@@ -4439,7 +4439,7 @@
         }
       ],
       "bye_adjustment": null,
-      "explanation": "State ranking: down 1 spot to No. 137 (from No. 136). MFPI rating: decreased 0.3 points to 40.5. Opponent-adjusted performance percentile 36.6; schedule-strength percentile 42.0."
+      "explanation": "State ranking: unchanged at No. 137. MFPI rating: unchanged at 40.5. Opponent-adjusted performance percentile 36.6; schedule-strength percentile 42.0."
     },
     {
       "team_id": "southeast-lauderdale",
@@ -4453,12 +4453,12 @@
       "class_rank": 19,
       "mfpi": 39.2,
       "mfpi_unrounded": 39.25,
-      "previous_state_rank": 139,
-      "state_rank_change": -2,
+      "previous_state_rank": 141,
+      "state_rank_change": 0,
       "previous_class_rank": 19,
       "class_rank_change": 0,
-      "previous_mfpi": 40.1,
-      "mfpi_change": -0.9,
+      "previous_mfpi": 39.2,
+      "mfpi_change": 0.0,
       "pf_per_game": 24.3,
       "pa_per_game": 20.6,
       "pending_games": 0,
@@ -4469,7 +4469,7 @@
       "class_schedule_delta": -0.25,
       "schedule_direction": "Mostly same class",
       "maxpreps_state_rank": 169,
-      "maxpreps_rating": 31.95,
+      "maxpreps_rating": 31.98,
       "maxpreps_strength": 19.8,
       "components": {
         "performance": {
@@ -4680,7 +4680,7 @@
         }
       ],
       "bye_adjustment": null,
-      "explanation": "State ranking: down 2 spots to No. 141 (from No. 139). MFPI rating: decreased 0.9 points to 39.2. Opponent-adjusted performance percentile 37.9; schedule-strength percentile 25.0."
+      "explanation": "State ranking: unchanged at No. 141. MFPI rating: unchanged at 39.2. Opponent-adjusted performance percentile 37.9; schedule-strength percentile 25.0."
     },
     {
       "team_id": "obannon",
@@ -4692,14 +4692,14 @@
       "games_played": 11,
       "state_rank": 143,
       "class_rank": 20,
-      "mfpi": 39.0,
-      "mfpi_unrounded": 38.95982143,
-      "previous_state_rank": 147,
-      "state_rank_change": 4,
-      "previous_class_rank": 21,
-      "class_rank_change": 1,
-      "previous_mfpi": 38.5,
-      "mfpi_change": 0.5,
+      "mfpi": 38.9,
+      "mfpi_unrounded": 38.91517857,
+      "previous_state_rank": 143,
+      "state_rank_change": 0,
+      "previous_class_rank": 20,
+      "class_rank_change": 0,
+      "previous_mfpi": 39.0,
+      "mfpi_change": -0.1,
       "pf_per_game": 29.4,
       "pa_per_game": 12.5,
       "pending_games": 0,
@@ -4709,8 +4709,8 @@
       "down_games": 5,
       "class_schedule_delta": -0.818,
       "schedule_direction": "Playing down",
-      "maxpreps_state_rank": 149,
-      "maxpreps_rating": 34.83,
+      "maxpreps_state_rank": 150,
+      "maxpreps_rating": 34.82,
       "maxpreps_strength": 11.7,
       "components": {
         "performance": {
@@ -4726,10 +4726,10 @@
           "contribution": 0.625
         },
         "maxpreps_rank": {
-          "raw": -149.0,
-          "normalized": 44.642857,
+          "raw": -150.0,
+          "normalized": 44.196429,
           "weight": 0.1,
-          "contribution": 4.464286
+          "contribution": 4.419643
         },
         "maxpreps_sos": {
           "raw": 11.7,
@@ -4908,7 +4908,7 @@
         }
       ],
       "bye_adjustment": null,
-      "explanation": "State ranking: up 4 spots to No. 143 (from No. 147). MFPI rating: increased 0.5 points to 39.0. Opponent-adjusted performance percentile 42.4; schedule-strength percentile 3.1."
+      "explanation": "State ranking: unchanged at No. 143. MFPI rating: decreased 0.1 points to 38.9. Opponent-adjusted performance percentile 42.4; schedule-strength percentile 3.1."
     },
     {
       "team_id": "independence",
@@ -4922,12 +4922,12 @@
       "class_rank": 21,
       "mfpi": 38.6,
       "mfpi_unrounded": 38.56919643,
-      "previous_state_rank": 148,
-      "state_rank_change": 3,
-      "previous_class_rank": 22,
-      "class_rank_change": 1,
-      "previous_mfpi": 38.2,
-      "mfpi_change": 0.4,
+      "previous_state_rank": 145,
+      "state_rank_change": 0,
+      "previous_class_rank": 21,
+      "class_rank_change": 0,
+      "previous_mfpi": 38.6,
+      "mfpi_change": 0.0,
       "pf_per_game": 25.9,
       "pa_per_game": 24.2,
       "pending_games": 0,
@@ -4938,7 +4938,7 @@
       "class_schedule_delta": -0.222,
       "schedule_direction": "Mostly same class",
       "maxpreps_state_rank": 156,
-      "maxpreps_rating": 33.82,
+      "maxpreps_rating": 33.68,
       "maxpreps_strength": 21.6,
       "components": {
         "performance": {
@@ -5123,7 +5123,7 @@
         }
       ],
       "bye_adjustment": null,
-      "explanation": "State ranking: up 3 spots to No. 145 (from No. 148). MFPI rating: increased 0.4 points to 38.6. Opponent-adjusted performance percentile 35.7; schedule-strength percentile 26.3."
+      "explanation": "State ranking: unchanged at No. 145. MFPI rating: unchanged at 38.6. Opponent-adjusted performance percentile 35.7; schedule-strength percentile 26.3."
     },
     {
       "team_id": "union",
@@ -5139,10 +5139,10 @@
       "mfpi_unrounded": 38.45535714,
       "previous_state_rank": 146,
       "state_rank_change": 0,
-      "previous_class_rank": 20,
-      "class_rank_change": -2,
-      "previous_mfpi": 38.7,
-      "mfpi_change": -0.2,
+      "previous_class_rank": 22,
+      "class_rank_change": 0,
+      "previous_mfpi": 38.5,
+      "mfpi_change": 0.0,
       "pf_per_game": 23.3,
       "pa_per_game": 24.3,
       "pending_games": 0,
@@ -5153,7 +5153,7 @@
       "class_schedule_delta": -0.364,
       "schedule_direction": "Playing down",
       "maxpreps_state_rank": 168,
-      "maxpreps_rating": 32.34,
+      "maxpreps_rating": 32.33,
       "maxpreps_strength": 22.1,
       "components": {
         "performance": {
@@ -5351,7 +5351,7 @@
         }
       ],
       "bye_adjustment": null,
-      "explanation": "State ranking: unchanged at No. 146. MFPI rating: decreased 0.2 points to 38.5. Opponent-adjusted performance percentile 34.8; schedule-strength percentile 33.5."
+      "explanation": "State ranking: unchanged at No. 146. MFPI rating: unchanged at 38.5. Opponent-adjusted performance percentile 34.8; schedule-strength percentile 33.5."
     },
     {
       "team_id": "tylertown",
@@ -5365,12 +5365,12 @@
       "class_rank": 23,
       "mfpi": 37.2,
       "mfpi_unrounded": 37.1875,
-      "previous_state_rank": 150,
-      "state_rank_change": -1,
+      "previous_state_rank": 151,
+      "state_rank_change": 0,
       "previous_class_rank": 23,
       "class_rank_change": 0,
-      "previous_mfpi": 37.7,
-      "mfpi_change": -0.5,
+      "previous_mfpi": 37.2,
+      "mfpi_change": 0.0,
       "pf_per_game": 18.2,
       "pa_per_game": 30.3,
       "pending_games": 0,
@@ -5381,7 +5381,7 @@
       "class_schedule_delta": 0.455,
       "schedule_direction": "Playing up",
       "maxpreps_state_rank": 173,
-      "maxpreps_rating": 31.73,
+      "maxpreps_rating": 31.71,
       "maxpreps_strength": 26.7,
       "components": {
         "performance": {
@@ -5579,7 +5579,7 @@
         }
       ],
       "bye_adjustment": null,
-      "explanation": "State ranking: down 1 spot to No. 151 (from No. 150). MFPI rating: decreased 0.5 points to 37.2. Opponent-adjusted performance percentile 31.2; schedule-strength percentile 49.6."
+      "explanation": "State ranking: unchanged at No. 151. MFPI rating: unchanged at 37.2. Opponent-adjusted performance percentile 31.2; schedule-strength percentile 49.6."
     },
     {
       "team_id": "jefferson-county",
@@ -5597,8 +5597,8 @@
       "state_rank_change": 0,
       "previous_class_rank": 24,
       "class_rank_change": 0,
-      "previous_mfpi": 32.7,
-      "mfpi_change": -0.2,
+      "previous_mfpi": 32.5,
+      "mfpi_change": 0.0,
       "pf_per_game": 17.2,
       "pa_per_game": 27.6,
       "pending_games": 0,
@@ -5609,7 +5609,7 @@
       "class_schedule_delta": 0.2,
       "schedule_direction": "Mostly same class",
       "maxpreps_state_rank": 197,
-      "maxpreps_rating": 25.64,
+      "maxpreps_rating": 25.63,
       "maxpreps_strength": 26.0,
       "components": {
         "performance": {
@@ -5794,7 +5794,7 @@
         }
       ],
       "bye_adjustment": null,
-      "explanation": "State ranking: unchanged at No. 165. MFPI rating: decreased 0.2 points to 32.5. Opponent-adjusted performance percentile 28.1; schedule-strength percentile 45.1."
+      "explanation": "State ranking: unchanged at No. 165. MFPI rating: unchanged at 32.5. Opponent-adjusted performance percentile 28.1; schedule-strength percentile 45.1."
     },
     {
       "team_id": "west-marion",
@@ -5808,12 +5808,12 @@
       "class_rank": 25,
       "mfpi": 31.8,
       "mfpi_unrounded": 31.77455357,
-      "previous_state_rank": 166,
-      "state_rank_change": -1,
+      "previous_state_rank": 167,
+      "state_rank_change": 0,
       "previous_class_rank": 25,
       "class_rank_change": 0,
-      "previous_mfpi": 32.3,
-      "mfpi_change": -0.5,
+      "previous_mfpi": 31.8,
+      "mfpi_change": 0.0,
       "pf_per_game": 14.0,
       "pa_per_game": 36.6,
       "pending_games": 0,
@@ -5824,7 +5824,7 @@
       "class_schedule_delta": 0.0,
       "schedule_direction": "Mostly same class",
       "maxpreps_state_rank": 199,
-      "maxpreps_rating": 24.87,
+      "maxpreps_rating": 24.91,
       "maxpreps_strength": 29.4,
       "components": {
         "performance": {
@@ -6022,7 +6022,7 @@
         }
       ],
       "bye_adjustment": null,
-      "explanation": "State ranking: down 1 spot to No. 167 (from No. 166). MFPI rating: decreased 0.5 points to 31.8. Opponent-adjusted performance percentile 24.6; schedule-strength percentile 57.6."
+      "explanation": "State ranking: unchanged at No. 167. MFPI rating: unchanged at 31.8. Opponent-adjusted performance percentile 24.6; schedule-strength percentile 57.6."
     },
     {
       "team_id": "coahoma-county",
@@ -6040,8 +6040,8 @@
       "state_rank_change": 0,
       "previous_class_rank": 26,
       "class_rank_change": 0,
-      "previous_mfpi": 29.5,
-      "mfpi_change": 0.3,
+      "previous_mfpi": 29.8,
+      "mfpi_change": 0.0,
       "pf_per_game": 17.8,
       "pa_per_game": 29.8,
       "pending_games": 0,
@@ -6052,7 +6052,7 @@
       "class_schedule_delta": -0.3,
       "schedule_direction": "Playing down",
       "maxpreps_state_rank": 202,
-      "maxpreps_rating": 23.98,
+      "maxpreps_rating": 23.94,
       "maxpreps_strength": 24.2,
       "components": {
         "performance": {
@@ -6237,7 +6237,7 @@
         }
       ],
       "bye_adjustment": null,
-      "explanation": "State ranking: unchanged at No. 169. MFPI rating: increased 0.3 points to 29.8. Opponent-adjusted performance percentile 25.0; schedule-strength percentile 38.4."
+      "explanation": "State ranking: unchanged at No. 169. MFPI rating: unchanged at 29.8. Opponent-adjusted performance percentile 25.0; schedule-strength percentile 38.4."
     },
     {
       "team_id": "amanda-elzy",
@@ -6251,12 +6251,12 @@
       "class_rank": 27,
       "mfpi": 29.1,
       "mfpi_unrounded": 29.05133929,
-      "previous_state_rank": 173,
-      "state_rank_change": 3,
-      "previous_class_rank": 28,
-      "class_rank_change": 1,
-      "previous_mfpi": 28.4,
-      "mfpi_change": 0.7,
+      "previous_state_rank": 170,
+      "state_rank_change": 0,
+      "previous_class_rank": 27,
+      "class_rank_change": 0,
+      "previous_mfpi": 29.1,
+      "mfpi_change": 0.0,
       "pf_per_game": 9.3,
       "pa_per_game": 34.1,
       "pending_games": 0,
@@ -6267,7 +6267,7 @@
       "class_schedule_delta": 0.545,
       "schedule_direction": "Playing up",
       "maxpreps_state_rank": 207,
-      "maxpreps_rating": 23.03,
+      "maxpreps_rating": 23.02,
       "maxpreps_strength": 29.0,
       "components": {
         "performance": {
@@ -6465,7 +6465,7 @@
         }
       ],
       "bye_adjustment": null,
-      "explanation": "State ranking: up 3 spots to No. 170 (from No. 173). MFPI rating: increased 0.7 points to 29.1. Opponent-adjusted performance percentile 20.5; schedule-strength percentile 52.7."
+      "explanation": "State ranking: unchanged at No. 170. MFPI rating: unchanged at 29.1. Opponent-adjusted performance percentile 20.5; schedule-strength percentile 52.7."
     },
     {
       "team_id": "pisgah",
@@ -6479,12 +6479,12 @@
       "class_rank": 28,
       "mfpi": 28.8,
       "mfpi_unrounded": 28.76116071,
-      "previous_state_rank": 171,
-      "state_rank_change": -1,
-      "previous_class_rank": 27,
-      "class_rank_change": -1,
-      "previous_mfpi": 29.1,
-      "mfpi_change": -0.3,
+      "previous_state_rank": 172,
+      "state_rank_change": 0,
+      "previous_class_rank": 28,
+      "class_rank_change": 0,
+      "previous_mfpi": 28.8,
+      "mfpi_change": 0.0,
       "pf_per_game": 21.8,
       "pa_per_game": 24.1,
       "pending_games": 0,
@@ -6495,7 +6495,7 @@
       "class_schedule_delta": -0.545,
       "schedule_direction": "Playing down",
       "maxpreps_state_rank": 198,
-      "maxpreps_rating": 25.11,
+      "maxpreps_rating": 25.1,
       "maxpreps_strength": 19.8,
       "components": {
         "performance": {
@@ -6693,7 +6693,7 @@
         }
       ],
       "bye_adjustment": null,
-      "explanation": "State ranking: down 1 spot to No. 172 (from No. 171). MFPI rating: decreased 0.3 points to 28.8. Opponent-adjusted performance percentile 26.3; schedule-strength percentile 20.1."
+      "explanation": "State ranking: unchanged at No. 172. MFPI rating: unchanged at 28.8. Opponent-adjusted performance percentile 26.3; schedule-strength percentile 20.1."
     },
     {
       "team_id": "nettleton",
@@ -6707,12 +6707,12 @@
       "class_rank": 29,
       "mfpi": 27.3,
       "mfpi_unrounded": 27.3125,
-      "previous_state_rank": 176,
-      "state_rank_change": 2,
+      "previous_state_rank": 174,
+      "state_rank_change": 0,
       "previous_class_rank": 29,
       "class_rank_change": 0,
-      "previous_mfpi": 26.5,
-      "mfpi_change": 0.8,
+      "previous_mfpi": 27.3,
+      "mfpi_change": 0.0,
       "pf_per_game": 12.2,
       "pa_per_game": 41.0,
       "pending_games": 0,
@@ -6723,7 +6723,7 @@
       "class_schedule_delta": -0.333,
       "schedule_direction": "Playing down",
       "maxpreps_state_rank": 235,
-      "maxpreps_rating": 11.65,
+      "maxpreps_rating": 11.66,
       "maxpreps_strength": 31.4,
       "components": {
         "performance": {
@@ -6895,7 +6895,7 @@
         }
       ],
       "bye_adjustment": null,
-      "explanation": "State ranking: up 2 spots to No. 174 (from No. 176). MFPI rating: increased 0.8 points to 27.3. Opponent-adjusted performance percentile 16.1; schedule-strength percentile 57.1."
+      "explanation": "State ranking: unchanged at No. 174. MFPI rating: unchanged at 27.3. Opponent-adjusted performance percentile 16.1; schedule-strength percentile 57.1."
     },
     {
       "team_id": "yazoo-county",
@@ -6913,8 +6913,8 @@
       "state_rank_change": 0,
       "previous_class_rank": 30,
       "class_rank_change": 0,
-      "previous_mfpi": 25.3,
-      "mfpi_change": 0.2,
+      "previous_mfpi": 25.5,
+      "mfpi_change": 0.0,
       "pf_per_game": 15.5,
       "pa_per_game": 17.8,
       "pending_games": 0,
@@ -6925,7 +6925,7 @@
       "class_schedule_delta": -0.3,
       "schedule_direction": "Playing down",
       "maxpreps_state_rank": 211,
-      "maxpreps_rating": 21.65,
+      "maxpreps_rating": 21.68,
       "maxpreps_strength": 16.9,
       "components": {
         "performance": {
@@ -7110,7 +7110,7 @@
         }
       ],
       "bye_adjustment": null,
-      "explanation": "State ranking: unchanged at No. 179. MFPI rating: increased 0.2 points to 25.5. Opponent-adjusted performance percentile 22.3; schedule-strength percentile 14.3."
+      "explanation": "State ranking: unchanged at No. 179. MFPI rating: unchanged at 25.5. Opponent-adjusted performance percentile 22.3; schedule-strength percentile 14.3."
     },
     {
       "team_id": "belmont",
@@ -7123,13 +7123,13 @@
       "state_rank": 181,
       "class_rank": 31,
       "mfpi": 25.2,
-      "mfpi_unrounded": 25.1875,
-      "previous_state_rank": 182,
-      "state_rank_change": 1,
+      "mfpi_unrounded": 25.16517857,
+      "previous_state_rank": 181,
+      "state_rank_change": 0,
       "previous_class_rank": 31,
       "class_rank_change": 0,
-      "previous_mfpi": 25.0,
-      "mfpi_change": 0.2,
+      "previous_mfpi": 25.2,
+      "mfpi_change": 0.0,
       "pf_per_game": 24.5,
       "pa_per_game": 31.4,
       "pending_games": 1,
@@ -7140,7 +7140,7 @@
       "class_schedule_delta": -0.125,
       "schedule_direction": "Mostly same class",
       "maxpreps_state_rank": 205,
-      "maxpreps_rating": 23.27,
+      "maxpreps_rating": 23.23,
       "maxpreps_strength": 19.9,
       "components": {
         "performance": {
@@ -7163,9 +7163,9 @@
         },
         "maxpreps_sos": {
           "raw": 19.9,
-          "normalized": 24.776786,
+          "normalized": 24.553571,
           "weight": 0.1,
-          "contribution": 2.477679
+          "contribution": 2.455357
         },
         "record": {
           "raw": 0.3,
@@ -7325,7 +7325,7 @@
         }
       ],
       "bye_adjustment": null,
-      "explanation": "State ranking: up 1 spot to No. 181 (from No. 182). MFPI rating: increased 0.2 points to 25.2. Opponent-adjusted performance percentile 23.2; schedule-strength percentile 23.2. 1 listing due by the cutoff still lack a verified result."
+      "explanation": "State ranking: unchanged at No. 181. MFPI rating: unchanged at 25.2. Opponent-adjusted performance percentile 23.2; schedule-strength percentile 23.2. 1 listing due by the cutoff still lack a verified result."
     },
     {
       "team_id": "alcorn-central",
@@ -7343,8 +7343,8 @@
       "state_rank_change": 0,
       "previous_class_rank": 32,
       "class_rank_change": 0,
-      "previous_mfpi": 23.6,
-      "mfpi_change": 0.5,
+      "previous_mfpi": 24.1,
+      "mfpi_change": 0.0,
       "pf_per_game": 18.5,
       "pa_per_game": 22.9,
       "pending_games": 0,
@@ -7355,7 +7355,7 @@
       "class_schedule_delta": -0.182,
       "schedule_direction": "Mostly same class",
       "maxpreps_state_rank": 212,
-      "maxpreps_rating": 21.6,
+      "maxpreps_rating": 21.62,
       "maxpreps_strength": 17.2,
       "components": {
         "performance": {
@@ -7553,7 +7553,7 @@
         }
       ],
       "bye_adjustment": null,
-      "explanation": "State ranking: unchanged at No. 184. MFPI rating: increased 0.5 points to 24.1. Opponent-adjusted performance percentile 21.4; schedule-strength percentile 13.8."
+      "explanation": "State ranking: unchanged at No. 184. MFPI rating: unchanged at 24.1. Opponent-adjusted performance percentile 21.4; schedule-strength percentile 13.8."
     },
     {
       "team_id": "holly-springs",
@@ -7567,12 +7567,12 @@
       "class_rank": 33,
       "mfpi": 18.8,
       "mfpi_unrounded": 18.83035714,
-      "previous_state_rank": 195,
-      "state_rank_change": 1,
+      "previous_state_rank": 194,
+      "state_rank_change": 0,
       "previous_class_rank": 33,
       "class_rank_change": 0,
-      "previous_mfpi": 18.1,
-      "mfpi_change": 0.7,
+      "previous_mfpi": 18.8,
+      "mfpi_change": 0.0,
       "pf_per_game": 18.8,
       "pa_per_game": 32.8,
       "pending_games": 0,
@@ -7583,7 +7583,7 @@
       "class_schedule_delta": -0.333,
       "schedule_direction": "Playing down",
       "maxpreps_state_rank": 243,
-      "maxpreps_rating": 9.84,
+      "maxpreps_rating": 9.86,
       "maxpreps_strength": 19.3,
       "components": {
         "performance": {
@@ -7768,7 +7768,7 @@
         }
       ],
       "bye_adjustment": null,
-      "explanation": "State ranking: up 1 spot to No. 194 (from No. 195). MFPI rating: increased 0.7 points to 18.8. Opponent-adjusted performance percentile 15.6; schedule-strength percentile 21.9."
+      "explanation": "State ranking: unchanged at No. 194. MFPI rating: unchanged at 18.8. Opponent-adjusted performance percentile 15.6; schedule-strength percentile 21.9."
     },
     {
       "team_id": "st-patrick",
@@ -7786,8 +7786,8 @@
       "state_rank_change": 0,
       "previous_class_rank": 34,
       "class_rank_change": 0,
-      "previous_mfpi": 17.1,
-      "mfpi_change": -0.5,
+      "previous_mfpi": 16.6,
+      "mfpi_change": 0.0,
       "pf_per_game": 20.3,
       "pa_per_game": 25.9,
       "pending_games": 0,
@@ -7798,7 +7798,7 @@
       "class_schedule_delta": -0.714,
       "schedule_direction": "Playing down",
       "maxpreps_state_rank": 239,
-      "maxpreps_rating": 10.72,
+      "maxpreps_rating": 10.7,
       "maxpreps_strength": 10.2,
       "components": {
         "performance": {
@@ -7970,7 +7970,7 @@
         }
       ],
       "bye_adjustment": null,
-      "explanation": "State ranking: unchanged at No. 196. MFPI rating: decreased 0.5 points to 16.6. Opponent-adjusted performance percentile 14.7; schedule-strength percentile 8.5."
+      "explanation": "State ranking: unchanged at No. 196. MFPI rating: unchanged at 16.6. Opponent-adjusted performance percentile 14.7; schedule-strength percentile 8.5."
     },
     {
       "team_id": "mantachie",
@@ -7984,12 +7984,12 @@
       "class_rank": 35,
       "mfpi": 16.3,
       "mfpi_unrounded": 16.33705357,
-      "previous_state_rank": 200,
-      "state_rank_change": 1,
-      "previous_class_rank": 36,
-      "class_rank_change": 1,
-      "previous_mfpi": 16.2,
-      "mfpi_change": 0.1,
+      "previous_state_rank": 199,
+      "state_rank_change": 0,
+      "previous_class_rank": 35,
+      "class_rank_change": 0,
+      "previous_mfpi": 16.3,
+      "mfpi_change": 0.0,
       "pf_per_game": 21.6,
       "pa_per_game": 27.4,
       "pending_games": 0,
@@ -8000,7 +8000,7 @@
       "class_schedule_delta": -0.6,
       "schedule_direction": "Playing down",
       "maxpreps_state_rank": 228,
-      "maxpreps_rating": 15.49,
+      "maxpreps_rating": 15.48,
       "maxpreps_strength": 12.6,
       "components": {
         "performance": {
@@ -8185,7 +8185,7 @@
         }
       ],
       "bye_adjustment": null,
-      "explanation": "State ranking: up 1 spot to No. 199 (from No. 200). MFPI rating: increased 0.1 points to 16.3. Opponent-adjusted performance percentile 12.9; schedule-strength percentile 4.9."
+      "explanation": "State ranking: unchanged at No. 199. MFPI rating: unchanged at 16.3. Opponent-adjusted performance percentile 12.9; schedule-strength percentile 4.9."
     },
     {
       "team_id": "mclaurin",
@@ -8198,13 +8198,13 @@
       "state_rank": 201,
       "class_rank": 36,
       "mfpi": 16.1,
-      "mfpi_unrounded": 16.07589286,
-      "previous_state_rank": 197,
-      "state_rank_change": -4,
-      "previous_class_rank": 35,
-      "class_rank_change": -1,
-      "previous_mfpi": 17.0,
-      "mfpi_change": -0.9,
+      "mfpi_unrounded": 16.05357143,
+      "previous_state_rank": 201,
+      "state_rank_change": 0,
+      "previous_class_rank": 36,
+      "class_rank_change": 0,
+      "previous_mfpi": 16.1,
+      "mfpi_change": 0.0,
       "pf_per_game": 20.3,
       "pa_per_game": 42.1,
       "pending_games": 0,
@@ -8238,9 +8238,9 @@
         },
         "maxpreps_sos": {
           "raw": 19.9,
-          "normalized": 24.776786,
+          "normalized": 24.553571,
           "weight": 0.1,
-          "contribution": 2.477679
+          "contribution": 2.455357
         },
         "record": {
           "raw": 0.3,
@@ -8400,7 +8400,7 @@
         }
       ],
       "bye_adjustment": null,
-      "explanation": "State ranking: down 4 spots to No. 201 (from No. 197). MFPI rating: decreased 0.9 points to 16.1. Opponent-adjusted performance percentile 10.3; schedule-strength percentile 24.1."
+      "explanation": "State ranking: unchanged at No. 201. MFPI rating: unchanged at 16.1. Opponent-adjusted performance percentile 10.3; schedule-strength percentile 24.1."
     },
     {
       "team_id": "humphreys-county",
@@ -8413,7 +8413,7 @@
       "state_rank": 208,
       "class_rank": 37,
       "mfpi": 14.3,
-      "mfpi_unrounded": 14.32589286,
+      "mfpi_unrounded": 14.28125,
       "previous_state_rank": 208,
       "state_rank_change": 0,
       "previous_class_rank": 37,
@@ -8429,8 +8429,8 @@
       "down_games": 2,
       "class_schedule_delta": 0.0,
       "schedule_direction": "Mostly same class",
-      "maxpreps_state_rank": 253,
-      "maxpreps_rating": 6.62,
+      "maxpreps_state_rank": 254,
+      "maxpreps_rating": 5.55,
       "maxpreps_strength": 21.4,
       "components": {
         "performance": {
@@ -8446,10 +8446,10 @@
           "contribution": 6.875
         },
         "maxpreps_rank": {
-          "raw": -253.0,
-          "normalized": 5.803571,
+          "raw": -254.0,
+          "normalized": 5.357143,
           "weight": 0.1,
-          "contribution": 0.580357
+          "contribution": 0.535714
         },
         "maxpreps_sos": {
           "raw": 21.4,
@@ -8620,8 +8620,8 @@
       "state_rank_change": 0,
       "previous_class_rank": 38,
       "class_rank_change": 0,
-      "previous_mfpi": 10.9,
-      "mfpi_change": -0.1,
+      "previous_mfpi": 10.8,
+      "mfpi_change": 0.0,
       "pf_per_game": 17.2,
       "pa_per_game": 35.4,
       "pending_games": 0,
@@ -8632,7 +8632,7 @@
       "class_schedule_delta": -0.889,
       "schedule_direction": "Playing down",
       "maxpreps_state_rank": 250,
-      "maxpreps_rating": 7.84,
+      "maxpreps_rating": 7.89,
       "maxpreps_strength": 15.7,
       "components": {
         "performance": {
@@ -8817,7 +8817,7 @@
         }
       ],
       "bye_adjustment": null,
-      "explanation": "State ranking: unchanged at No. 215. MFPI rating: decreased 0.1 points to 10.8. Opponent-adjusted performance percentile 7.1; schedule-strength percentile 11.2."
+      "explanation": "State ranking: unchanged at No. 215. MFPI rating: unchanged at 10.8. Opponent-adjusted performance percentile 7.1; schedule-strength percentile 11.2."
     },
     {
       "team_id": "crystal-springs",
@@ -8835,8 +8835,8 @@
       "state_rank_change": 0,
       "previous_class_rank": 39,
       "class_rank_change": 0,
-      "previous_mfpi": 10.3,
-      "mfpi_change": -0.3,
+      "previous_mfpi": 10.0,
+      "mfpi_change": 0.0,
       "pf_per_game": 6.9,
       "pa_per_game": 40.8,
       "pending_games": 0,
@@ -8847,7 +8847,7 @@
       "class_schedule_delta": 0.111,
       "schedule_direction": "Mostly same class",
       "maxpreps_state_rank": 266,
-      "maxpreps_rating": -7.44,
+      "maxpreps_rating": -7.39,
       "maxpreps_strength": 20.3,
       "components": {
         "performance": {
@@ -9019,7 +9019,7 @@
         }
       ],
       "bye_adjustment": null,
-      "explanation": "State ranking: unchanged at No. 217. MFPI rating: decreased 0.3 points to 10.0. Opponent-adjusted performance percentile 2.2; schedule-strength percentile 28.6."
+      "explanation": "State ranking: unchanged at No. 217. MFPI rating: unchanged at 10.0. Opponent-adjusted performance percentile 2.2; schedule-strength percentile 28.6."
     }
   ]
 }
